@@ -83,39 +83,20 @@ Sunday                   112 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-HTML                     1 hr 20 mins        █████████████░░░░░░░░░░░░   53.22 % 
-CSS                      1 hr 5 mins         ███████████░░░░░░░░░░░░░░   43.37 % 
-Python                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
-JavaScript               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+HTML                     1 hr 14 mins        ███████████████░░░░░░░░░░   59.48 % 
+CSS                      50 mins             ██████████░░░░░░░░░░░░░░░   40.52 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 10 mins       ██████████████████████░░░   86.20 % 
-Claude Code              20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+VS Code                  2 hrs 5 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 31 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 5 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 mins (13.8%)
-
-✍️ 67 lines written by AI, 222 lines written by hand (23.18% AI-written)
-
-🔤 147,285 Input Tokens, 31,798 Output Tokens
-
-💵 $1.17 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 4 AI Prompts
-
-Sonnet                   67 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 23.18% of written lines came from AI
-📝 Concise Prompter — average 65 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 85.04% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -131,7 +112,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 12:40:56 UTC
+ Last Updated on 05/12/2026 05:47:17 UTC
 <!--END_SECTION:waka-->
 
 
