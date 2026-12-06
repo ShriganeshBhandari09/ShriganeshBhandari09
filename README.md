@@ -83,14 +83,14 @@ Sunday                   112 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-HTML                     1 hr 14 mins        ███████████████░░░░░░░░░░   59.48 % 
-CSS                      50 mins             ██████████░░░░░░░░░░░░░░░   40.52 % 
+HTML                     3 hrs 6 mins        ████████████████████░░░░░   78.57 % 
+CSS                      50 mins             █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 5 mins        █████████████████████████   100.00 % 
+VS Code                  3 hrs 57 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 5 mins        █████████████████████████   100.00 % 
+Windows                  3 hrs 57 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -112,7 +112,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 05:47:17 UTC
+ Last Updated on 06/12/2026 05:31:32 UTC
 <!--END_SECTION:waka-->
 
 
