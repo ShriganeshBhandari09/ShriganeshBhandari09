@@ -38,7 +38,7 @@
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C769%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C773%20hrs%2019%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-201%20hrs%208%20mins-blue?style=flat)
 
@@ -83,14 +83,15 @@ Sunday                   112 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-HTML                     3 hrs 6 mins        ████████████████████░░░░░   78.57 % 
-CSS                      50 mins             █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+HTML                     1 hr 52 mins        █████████████░░░░░░░░░░░░   50.08 % 
+Python                   1 hr 48 mins        ████████████░░░░░░░░░░░░░   48.16 % 
+Other                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 57 mins       █████████████████████████   100.00 % 
+VS Code                  3 hrs 44 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  3 hrs 57 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -112,7 +113,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 05:31:32 UTC
+ Last Updated on 07/12/2026 05:54:39 UTC
 <!--END_SECTION:waka-->
 
 
