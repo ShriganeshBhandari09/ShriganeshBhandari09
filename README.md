@@ -83,41 +83,41 @@ Sunday                   112 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JavaScript               9 hrs 40 mins       █████████████░░░░░░░░░░░░   50.74 % 
-HTML                     2 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-Markdown                 1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
-Python                   1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.69 % 
-SQL                      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
+JavaScript               9 hrs 29 mins       ██████████████░░░░░░░░░░░   57.32 % 
+Markdown                 1 hr 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
+Python                   1 hr 50 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+SQL                      1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+HTML                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 45 mins      ██████████████████░░░░░░░   72.20 % 
-VS Code                  5 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   27.80 % 
+Claude Code              13 hrs 3 mins       ████████████████████░░░░░   78.81 % 
+VS Code                  3 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
 
 💻 Operating System: 
-Windows                  19 hrs 4 mins       █████████████████████████   100.00 % 
+Windows                  16 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 22 mins (75.42%)
+⏱ AI Coding Time: 13 hrs 40 mins (82.52%)
 
-✍️ 28,457 lines written by AI, 28,600 lines written by hand (49.87% AI-written)
+✍️ 27,613 lines written by AI, 28,382 lines written by hand (49.31% AI-written)
 
-🔤 5,895,181 Input Tokens, 1,651,896 Output Tokens
+🔤 5,502,525 Input Tokens, 1,588,163 Output Tokens
 
-💵 $94.10 Estimated AI Cost This Week
+💵 $88.31 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 199 AI Prompts
+🧠 18 AI Sessions, 188 AI Prompts
 
-Sonnet                   16,879 lines        ██████████████░░░░░░░░░░░   56.65 % 
-Opus                     12,918 lines        ███████████░░░░░░░░░░░░░░   43.35 % 
+Sonnet                   16,927 lines        ███████████████░░░░░░░░░░   58.82 % 
+Opus                     11,851 lines        ██████████░░░░░░░░░░░░░░░   41.18 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 49.87% of written lines came from AI
-📝 Concise Prompter — average 404 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🔍 Hands-On Reviewer — 64.55% of changed lines were hand-edited
+⚖️ Balanced with AI — 49.31% of written lines came from AI
+📝 Concise Prompter — average 425 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🔍 Hands-On Reviewer — 65.24% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -133,7 +133,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 13:28:00 UTC
+ Last Updated on 13/12/2026 11:23:50 UTC
 <!--END_SECTION:waka-->
 
 
