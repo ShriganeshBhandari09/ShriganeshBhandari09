@@ -83,39 +83,39 @@ Sunday                   112 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JavaScript               1 hr 22 mins        █████████████░░░░░░░░░░░░   51.82 % 
-Other                    30 mins             █████░░░░░░░░░░░░░░░░░░░░   19.15 % 
-SQL                      27 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
-Markdown                 14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
-Bash                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+JavaScript               1 hr 19 mins        ██████████████░░░░░░░░░░░   56.99 % 
+Other                    30 mins             █████░░░░░░░░░░░░░░░░░░░░   21.74 % 
+SQL                      27 mins             █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 18 mins       ██████████████████████░░░   87.29 % 
-VS Code                  20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
+Claude Code              2 hrs 3 mins        ██████████████████████░░░   88.56 % 
+VS Code                  15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
 
 💻 Operating System: 
-Windows                  2 hrs 38 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 28 mins (93.88%)
+⏱ AI Coding Time: 2 hrs 13 mins (96.05%)
 
 ✍️ 1,672 lines written by AI, 5 lines written by hand (99.7% AI-written)
 
-🔤 840,370 Input Tokens, 181,786 Output Tokens
+🔤 618,864 Input Tokens, 139,128 Output Tokens
 
-💵 $7.03 Estimated AI Cost This Week
+💵 $5.60 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 66 AI Prompts
+🧠 2 AI Sessions, 53 AI Prompts
 
 Sonnet                   1,672 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.7% of written lines came from AI
-📝 Concise Prompter — average 97 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
+📝 Concise Prompter — average 104 characters per prompt
+🔁 Iterative Prompter — average 26 prompts per session
 🚀 High AI Trust — 0.3% of changed lines were hand-edited
 ```
 
@@ -132,7 +132,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 05:43:54 UTC
+ Last Updated on 30/12/2026 04:44:15 UTC
 <!--END_SECTION:waka-->
 
 
