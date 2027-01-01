@@ -48,7 +48,7 @@
 
 > 📦 495.0 kB Used in GitHub's Storage 
  > 
-> 🏆 49 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -83,37 +83,19 @@ Sunday                   112 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JavaScript               28 mins             █████████████████████████   99.01 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+Bash                     0 secs              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              28 mins             █████████████████████████   99.01 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+VS Code                  0 secs              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  28 mins             █████████████████████████   100.00 % 
+Windows                  0 secs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 mins (99.01%)
-
-✍️ 54 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 101,784 Input Tokens, 25,954 Output Tokens
-
-💵 $0.98 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 12 AI Prompts
-
-Sonnet                   54 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 85 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -129,7 +111,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 04:49:56 UTC
+ Last Updated on 01/01/2027 05:06:16 UTC
 <!--END_SECTION:waka-->
 
 
